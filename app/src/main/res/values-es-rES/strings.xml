@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dividir Cuentas</string>
+    <string name="label_amount">Cantidad</string>
+    <string name="label_people">Comensales</string>
+    <string name="label_tip">Propina</string>
+    <string name="label_rating">Valoración: %1$d</string>
+    <string name="button_calculate">Calcular</string>
+    <string name="total_to_pay">El total a pagar es: %.2f</string>
+    <string name="each_person_pays">Cada persona tiene que pagar: %.2f</string>
+</resources>

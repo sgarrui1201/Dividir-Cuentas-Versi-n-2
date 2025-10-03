@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MaterialApp</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_people">People</string>
+    <string name="label_tip">Tip</string>
+    <string name="label_rating">Rating: %1$d</string>
+    <string name="button_calculate">Calculate</string>
+    <string name="total_to_pay">Total to pay: %.2f</string>
+    <string name="each_person_pays">Each person pays: %.2f</string>
+</resources>
